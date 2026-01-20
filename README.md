@@ -1,25 +1,54 @@
-# SwiftLine: Real-Time Chat Application
+# 💬 Baatcheet – Real-Time Chat Application
 
-SwiftLine is a real-time chat application built using the MERN stack (MongoDB, Express, React, Node.js) with Socket.io for instant messaging. It provides users with a seamless and secure platform for communicating with friends, family, and colleagues in real-time.
+**Baatcheet** is a modern **real-time chat application** built using the **MERN stack** with **Socket.io** for instant communication. It provides a fast, secure, and interactive platform for users to communicate with individuals or groups in real time.
 
-## Features
+---
 
-❄️ **Tech Stack**: Built on MERN (MongoDB, Express, React, Node.js) + Socket.io for real-time communication. Styled with TailwindCSS and Daisy UI for a sleek interface.
+## 🚀 Features
 
-⭐ **Authentication & Authorization**: Secure user authentication and authorization using JWT tokens, ensuring data privacy and protection.
+- 🔐 **Authentication & Authorization**  
+  Secure user authentication using **JWT tokens** to ensure data privacy and protected access.
 
-👾 **Real-Time Messaging**: Enjoy instant messaging with Socket.io integration, allowing users to chat in real-time with individual users or groups.
+- 💬 **Real-Time Messaging**  
+  Instant one-to-one and group chat powered by **Socket.io** for seamless communication.
 
-🚀 **Online User Status**: See who's online with real-time user status updates, powered by Socket.io and React Context.
+- 🟢 **Online User Status**  
+  Live online/offline user presence tracking using **Socket.io** and **React Context**.
 
-👌 **Global State Management**: Manage application state efficiently with Zustand, ensuring smooth performance and responsiveness.
+- 🌐 **Responsive UI**  
+  Clean and modern user interface built with **Tailwind CSS** and **Daisy UI**.
 
-🐞 **Error Handling**: Comprehensive error handling implemented on both server and client sides, ensuring a seamless user experience.
+- 🧠 **Global State Management**  
+  Efficient and scalable state handling using **Zustand**.
 
-🎃 **Deployment**: Deploy your SwiftLine application effortlessly with professional-grade deployment practices, making it accessible to users worldwide.
+- 🐞 **Robust Error Handling**  
+  Client-side and server-side error handling for a smooth user experience.
 
-⏳ **And Much More!**: Explore additional features and functionalities to enhance your chatting experience!
+- 🚀 **Production-Ready Deployment**  
+  Configured for scalable and secure deployment.
 
-## Acknowledgements
+---
 
-Special thanks to the developers of MongoDB, Express, React, Node.js, and Socket.io for their amazing tools and frameworks that made building SwiftLine possible.
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js
+- Tailwind CSS
+- Daisy UI
+- JavaScript
+- Zustand
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT Authentication
+
+### Real-Time Communication
+- Socket.io
+
+---
+
+## 📂 Project Structure
+
